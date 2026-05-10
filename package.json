@@ -1,0 +1,21 @@
+{
+  "name": "tp9_soa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "producer": "node producer.js",
+    "consumer": "node consumer.js",
+    "server": "node server.js"
+  },
+  "keywords": [],
+  "author": "Souha Guezguez",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "kafkajs": "^2.2.4",
+    "mongoose": "^9.6.2"
+  }
+}
